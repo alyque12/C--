@@ -1,0 +1,20 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     main
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: __Z15getLoopStartValPKN4llvm4LoopE, symObjAddr: 0x0, symBinAddr: 0x100001C48, symSize: 0x128 }
+  - { offset: 0x44, size: 0x8, addend: 0x0, symName: __ZN4llvm30VerifyDisableABIBreakingChecksE, symObjAddr: 0x1F70, symBinAddr: 0x101AE4000, symSize: 0x0 }
+  - { offset: 0x13BADA, size: 0x8, addend: 0x0, symName: __Z15getLoopStartValPKN4llvm4LoopE, symObjAddr: 0x0, symBinAddr: 0x100001C48, symSize: 0x128 }
+  - { offset: 0x13C0FF, size: 0x8, addend: 0x0, symName: __Z13getLoopEndValPKN4llvm4LoopE, symObjAddr: 0x128, symBinAddr: 0x100001D70, symSize: 0x138 }
+  - { offset: 0x13C1F9, size: 0x8, addend: 0x0, symName: __Z13getLoopEndValPKN4llvm4LoopE, symObjAddr: 0x128, symBinAddr: 0x100001D70, symSize: 0x138 }
+  - { offset: 0x13C600, size: 0x8, addend: 0x0, symName: __Z14getLoopStepValPKN4llvm4LoopE, symObjAddr: 0x260, symBinAddr: 0x100001EA8, symSize: 0x1A8 }
+  - { offset: 0x13C6F8, size: 0x8, addend: 0x0, symName: __Z14getLoopStepValPKN4llvm4LoopE, symObjAddr: 0x260, symBinAddr: 0x100001EA8, symSize: 0x1A8 }
+  - { offset: 0x13CBF7, size: 0x8, addend: 0x0, symName: __Z13printLoopInfoPN4llvm4LoopE, symObjAddr: 0x408, symBinAddr: 0x100002050, symSize: 0x288 }
+  - { offset: 0x13CC7E, size: 0x8, addend: 0x0, symName: __Z13printLoopInfoPN4llvm4LoopE, symObjAddr: 0x408, symBinAddr: 0x100002050, symSize: 0x288 }
+  - { offset: 0x13D4AB, size: 0x8, addend: 0x0, symName: __Z13identifyLoopsRN4llvm6ModuleE, symObjAddr: 0x690, symBinAddr: 0x1000022D8, symSize: 0x31C }
+  - { offset: 0x13DB7C, size: 0x8, addend: 0x0, symName: __ZN4llvm11PassBuilderD2Ev, symObjAddr: 0xD90, symBinAddr: 0x1000029D8, symSize: 0xACC }
+  - { offset: 0x140C65, size: 0x8, addend: 0x0, symName: __ZN4llvm15AnalysisManagerINS_13LazyCallGraph3SCCEJRS1_EED2Ev, symObjAddr: 0x19DC, symBinAddr: 0x1000034A4, symSize: 0x180 }
+  - { offset: 0x141242, size: 0x8, addend: 0x0, symName: __ZN4llvm15AnalysisManagerINS_4LoopEJRNS_27LoopStandardAnalysisResultsEEED2Ev, symObjAddr: 0x1B5C, symBinAddr: 0x100003624, symSize: 0x180 }
+  - { offset: 0x1429F2, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x9AC, symBinAddr: 0x1000025F4, symSize: 0x3E4 }
+  - { offset: 0x1435DC, size: 0x8, addend: 0x0, symName: __ZN4llvm12SMDiagnosticD2Ev, symObjAddr: 0x1E5C, symBinAddr: 0x1000037A4, symSize: 0x10C }
+...

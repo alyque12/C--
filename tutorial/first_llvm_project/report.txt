@@ -1,0 +1,29 @@
+I was able to make sure that my output was correct by comparing it to the sum.ll file that I made by following the first part of the assignemnt. That file was supposed to be the decoded version of the LLVM IR and it matched up perfectly with what my code generated. The following is the sum.ll file:
+
+; Function Attrs: noinline nounwind optnone ssp uwtable(sync)
+define i32 @sum(i32 noundef %0, i32 noundef %1) #0 {
+  %3 = alloca i32, align 4
+  %4 = alloca i32, align 4
+  store i32 %0, ptr %3, align 4
+  store i32 %1, ptr %4, align 4
+  %5 = load i32, ptr %3, align 4
+  %6 = load i32, ptr %4, align 4
+  %7 = add nsw i32 %5, %6
+  ret i32 %7
+}
+
+As you can see in the sum function IR the instructions in the decoded IR are the same as what my output generates, the same goes for the main function, I compared that to the IR generated in the main.ll file which was as follows:
+
+; Function Attrs: noinline nounwind optnone ssp uwtable(sync)
+define i32 @main() #0 {
+  %1 = alloca i32, align 4
+  %2 = alloca i32, align 4
+  store i32 0, ptr %1, align 4
+  %3 = call i32 @sum(i32 noundef 3, i32 noundef 4)
+  store i32 %3, ptr %2, align 4
+  %4 = load i32, ptr %2, align 4
+  %5 = call i32 (ptr, ...) @printf(ptr noundef @.str, i32 noundef %4)
+  ret i32 0
+}
+
+These two files were able to help me confirm that my output was correct, also the homework file contained an expected output section that further cemented my belief.

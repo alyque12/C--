@@ -1,0 +1,17 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     main
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: __Z20removeRedundantLoadsRN4llvm8FunctionE, symObjAddr: 0x0, symBinAddr: 0x100001C48, symSize: 0x74C }
+  - { offset: 0x44, size: 0x8, addend: 0x0, symName: __ZN4llvm30VerifyDisableABIBreakingChecksE, symObjAddr: 0x1810, symBinAddr: 0x1009E0000, symSize: 0x0 }
+  - { offset: 0x7EA58, size: 0x8, addend: 0x0, symName: __ZSt28__throw_bad_array_new_lengthB8un170006v, symObjAddr: 0x17B0, symBinAddr: 0x1000033F8, symSize: 0xC }
+  - { offset: 0x7EA76, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeINS_12__value_typeINS_5tupleIJPN4llvm5ValueES5_EEEPNS3_11InstructionEEENS_19__map_value_compareIS6_S9_NS_4lessIS6_EELb1EEENS_9allocatorIS9_EEE7destroyEPNS_11__tree_nodeIS9_PvEE, symObjAddr: 0x17BC, symBinAddr: 0x100003404, symSize: 0x48 }
+  - { offset: 0x87DF8, size: 0x8, addend: 0x0, symName: __Z20removeRedundantLoadsRN4llvm8FunctionE, symObjAddr: 0x0, symBinAddr: 0x100001C48, symSize: 0x74C }
+  - { offset: 0x8934E, size: 0x8, addend: 0x0, symName: __Z24removeRedundantBinaryOpsRN4llvm8FunctionE, symObjAddr: 0x74C, symBinAddr: 0x100002394, symSize: 0x800 }
+  - { offset: 0x89359, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeINS_12__value_typeIPN4llvm5ValueEPNS2_11InstructionEEENS_19__map_value_compareIS4_S7_NS_4lessIS4_EELb1EEENS_9allocatorIS7_EEE7destroyEPNS_11__tree_nodeIS7_PvEE, symObjAddr: 0x1768, symBinAddr: 0x1000033B0, symSize: 0x48 }
+  - { offset: 0x89C30, size: 0x8, addend: 0x0, symName: __Z24removeRedundantBinaryOpsRN4llvm8FunctionE, symObjAddr: 0x74C, symBinAddr: 0x100002394, symSize: 0x800 }
+  - { offset: 0x8B2E8, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xF4C, symBinAddr: 0x100002B94, symSize: 0x710 }
+  - { offset: 0x8B2F3, size: 0x8, addend: 0x0, symName: __ZNSt3__16__treeINS_12__value_typeINS_5tupleIJPN4llvm5ValueES5_EEEPNS3_11InstructionEEENS_19__map_value_compareIS6_S9_NS_4lessIS6_EELb1EEENS_9allocatorIS9_EEE7destroyEPNS_11__tree_nodeIS9_PvEE, symObjAddr: 0x17BC, symBinAddr: 0x100003404, symSize: 0x48 }
+  - { offset: 0x8C471, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0xF4C, symBinAddr: 0x100002B94, symSize: 0x710 }
+  - { offset: 0x8D819, size: 0x8, addend: 0x0, symName: __ZN4llvm12SMDiagnosticD2Ev, symObjAddr: 0x165C, symBinAddr: 0x1000032A4, symSize: 0x10C }
+...
